@@ -16,10 +16,10 @@ and [design/ROADMAP.md](https://github.com/Ding-Ding-Projects/material-bluemap/b
 
 ## Verification
 
-The current default-branch local workspace gate at `2887d71dcd2593b723b73529603656a448bc3b32`
+The current default-branch local workspace gate at `c01aab6f518488ca4a30a55448dba6b454f82f4b`
 covers 349 test files, 5,602 passing tests, and 3 skipped tests, with all 13 package typechecks,
 lint, production build, and generated-changelog checks passing. The Pages workflow for this SHA
-is [run 30947383413](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/30947383413)
-and the CI workflow is [run 30947383497](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/30947383497);
+is [run 30949038749](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/30949038749)
+and the CI workflow is [run 30949039121](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/30949039121);
 both are pending at the time of this edit. A pending workflow is not described as a successful
 deployment.
