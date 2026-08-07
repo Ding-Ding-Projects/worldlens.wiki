@@ -45,9 +45,11 @@ scenario identity, and complete classification.
 
 Hosted run
 [`31173078455`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31173078455)
-is the exact run for the current branch tip. It is **running**; no terminal hosted conclusion is
-claimed yet. Local lint, all 13 package typechecks, the workspace build, and full `pnpm test:ci` are
-terminal green.
+is terminal green for the current branch tip. Workflow lint, the seven BlueMap implementations,
+the real Java CLI round trip, workspace lint/build/all 13 package typechecks, the Windows Squirrel
+installer, generated-world render, and the real-app screenshot capture all passed. The full suite
+reported **650 test files passed**, **5 skipped**, **9,563 tests passed**, and **18 skipped**. Release
+publication was correctly skipped on the phase branch.
 
 That branch proof is not the live website. Issue
 [#92](https://github.com/Ding-Ding-Projects/material-bluemap/issues/92) remains open until the

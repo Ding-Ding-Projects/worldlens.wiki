@@ -75,9 +75,12 @@ final state fails the run. A committed guard rejects legacy or incomplete proof 
 
 Run
 [`31173078455`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31173078455)
-is the exact cloud run for `28902b48ed3c8aa3a7314c6aff791952908c97e7`. It remains **running**
-until GitHub reports a terminal conclusion; no hosted success is claimed in advance. Local lint,
-all 13 package typechecks, the workspace build, and the full `pnpm test:ci` run are terminal green.
+is the exact terminal-green cloud run for `28902b48ed3c8aa3a7314c6aff791952908c97e7`.
+Workflow lint, the seven BlueMap implementations, the real Java CLI round trip, workspace lint,
+build, all 13 package typechecks, the Windows Squirrel installer, generated-world render, and the
+real-app screenshot capture all passed. The full suite reported **650 test files passed**, **5
+skipped**, **9,563 tests passed**, and **18 skipped**. Release publication was correctly skipped on
+the phase branch.
 
 ## Verification boundary
 
