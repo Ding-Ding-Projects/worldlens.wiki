@@ -55,6 +55,29 @@ reported **660 test files passed**, **5 skipped**, **9,686 tests passed**, and *
 screenshot gate reported **24 passed** and uploaded 166 evidence files. Release publication was
 correctly skipped on the phase branch.
 
-That branch proof was followed by default-branch integration and live-site verification. Issue
-[#92](https://github.com/Ding-Ding-Projects/worldlens/issues/92) is closed with the terminal Pages
-run and published-origin readback recorded on the issue.
+Default branch
+[`64858ee71f2ee47e07dd7f6aa0de969e5ac3be02`](https://github.com/Ding-Ding-Projects/worldlens/commit/64858ee71f2ee47e07dd7f6aa0de969e5ac3be02)
+now contains the phase. Pages run
+[`31185003139`](https://github.com/Ding-Ding-Projects/worldlens/actions/runs/31185003139)
+passed both build and deployment for that exact SHA. A fresh off-screen readback of the published
+site then proved the 390×844 rail starts collapsed with a reachable 44×44 toggle,
+expansion/collapse keeps focus and correct ARIA, both explicit states persist across reloads, and
+document/body horizontal overflow stays at zero. The 1024×768 desktop proof also passed with no
+accidental clipping. The live page identifies worldlens **0.1.0**, displays the verified Windows
+Squirrel installer metadata, loads the new hashed asset, and exposes both the Pages feature card
+and its detailed guarded-inventory article.
+
+Default-branch CI
+[`31185003294`](https://github.com/Ding-Ding-Projects/worldlens/actions/runs/31185003294)
+is terminal green at the same SHA: **660 test files / 9,686 tests**, every build and typecheck, the
+real Java CLI round trip, generated-world render, Windows Squirrel installer, release publication
+and 24-test screenshot gate passed. Release
+[`v0.1.0-build.734`](https://github.com/Ding-Ding-Projects/worldlens/releases/tag/v0.1.0-build.734)
+is non-draft and targets that exact commit.
+
+![Live compact Pages navigation at exact integrated default-branch SHA](images/pages-live-64858ee-mobile-collapsed.png)
+
+The branch, exact default branch, both hosted workflows and the published website were proven.
+Issue [#92](https://github.com/Ding-Ding-Projects/worldlens/issues/92) is closed. The later atomic
+cutover renamed the physical repository and Pages URL to Worldlens; the links above now use the
+canonical location while retaining the exact historical commits and runs.

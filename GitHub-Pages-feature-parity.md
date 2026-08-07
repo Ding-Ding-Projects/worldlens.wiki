@@ -86,11 +86,50 @@ skipped**, **9,686 tests passed**, and **18 skipped**. The screenshot gate repor
 and uploaded 166 files in the evidence artifact. Release publication was correctly skipped on the
 phase branch.
 
+## Default-branch and live-site proof
+
+Exact default-branch commit
+[`64858ee71f2ee47e07dd7f6aa0de969e5ac3be02`](https://github.com/Ding-Ding-Projects/worldlens/commit/64858ee71f2ee47e07dd7f6aa0de969e5ac3be02)
+contains the integrated phase. Pages run
+[`31185003139`](https://github.com/Ding-Ding-Projects/worldlens/actions/runs/31185003139)
+is terminal green for that SHA: both **Build site** and **Deploy to Pages** passed.
+Default-branch CI run
+[`31185003294`](https://github.com/Ding-Ding-Projects/worldlens/actions/runs/31185003294)
+is also terminal green for the same SHA. It passed workflow lint, workspace lint/build/all 13
+package typechecks, **660 test files and 9,686 tests**, all seven BlueMap builds, the real Java CLI
+round trip, a generated-world render, the Windows Squirrel installer, release publication and the
+24-test real-app capture gate with 166 uploaded evidence files. The run published non-draft release
+[`v0.1.0-build.734`](https://github.com/Ding-Ding-Projects/worldlens/releases/tag/v0.1.0-build.734)
+at that exact commit with `Worldlens-0.1.734-Setup.exe`, the full Squirrel package, `RELEASES`, the
+direct jar checksum index, server plugins, extras and the catalog photo.
+
+The published site was then driven through an isolated off-screen Chrome desktop rather
+than inferred from the workflow badge. At 390×844 CSS pixels a clean profile started with the side
+navigation collapsed and left a 44×44 expand control visible. Expanding and collapsing each kept
+focus on the control, changed `aria-expanded`, kept `aria-controls="site-primary-navigation"`
+bound to a real element, and persisted the explicit choice across a full reload. Both document and
+body horizontal overflow measured zero. At 1024×768 the navigation started expanded, remained
+reachable, and the complete proof again reported zero accidental clipping.
+
+The live page loaded its hashed `index-CjkOaJGA.js` bundle, identified the product as
+**worldlens**, and rendered **Version 0.1.0 · Windows · Squirrel.Windows installer · 148 MiB ·
+published 2026-08-07**. Its Home feature card states that the Pages site carries settings,
+language and tone, tab searches, regex builders, command-palette teleport, appearance editors,
+notifications, exports and accessibility, with the phone rail collapsed by default. Opening the
+live **GitHub Pages feature parity** article exposed the guarded feature inventory, session-only
+Home Assistant credential rule, persisted panel geometry and collapsible-navigation evidence.
+
+![Live worldlens Pages site at 390 by 844 CSS pixels, with the navigation collapsed and its expand control reachable](images/pages-live-64858ee-mobile-collapsed.png)
+
 ## Verification boundary
 
-The screenshots, metrics and hosted run prove the source branch and its built artifacts. The
-follow-up default-branch Pages run and published-origin readback are recorded in closed issue
-[#92](https://github.com/Ding-Ding-Projects/worldlens/issues/92).
+The source branch, exact default-branch ancestry, terminal CI, Pages build/deploy and published
+origin were all read back. The live site proof covers the compact default, toggle size,
+ARIA, focus, persistence, desktop expansion, overflow, hashed bundle, release metadata and guarded
+feature text rather than relying on workflow status alone. Issue
+[#92](https://github.com/Ding-Ding-Projects/worldlens/issues/92) is closed. The later atomic cutover
+renamed both the physical repository and Pages route to Worldlens; canonical links now point there
+without changing the historical evidence.
 
 ## Suggested pages
 
