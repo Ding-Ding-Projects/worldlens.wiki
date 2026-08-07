@@ -32,9 +32,12 @@ and [design/ROADMAP.md](https://github.com/Ding-Ding-Projects/material-bluemap/b
 
 ## Verification boundary
 
-The rejected-proof repair is on branch commits
-[`82139b484903d81997e11306292983dbd55a608f`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/82139b484903d81997e11306292983dbd55a608f)
-and [`28902b48ed3c8aa3a7314c6aff791952908c97e7`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/28902b48ed3c8aa3a7314c6aff791952908c97e7).
+The final integrated phase branch is
+[`95a3e689c5a1605a0140452138c8ff18fd9f73db`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/95a3e689c5a1605a0140452138c8ff18fd9f73db).
+It contains exact corrected default-branch commit
+[`ff2a8db67329311357f3ffe858d1d78b25ac7ab1`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/ff2a8db67329311357f3ffe858d1d78b25ac7ab1)
+through merge
+[`f713d1a5dcbc2209711f24b3ca5b7a2b3c584916`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/f713d1a5dcbc2209711f24b3ca5b7a2b3c584916).
 Eighteen machine-readable production-build records and fourteen genuine headless captures cover ten
 routes at compact 360, 390 and 414 CSS-pixel viewports, bilingual 390 CSS pixels at 200%, and a
 1024 CSS-pixel desktop. All 18 records use schema version 2. The driver records every overflow
@@ -44,12 +47,13 @@ final collapse state, toggle visibility, hidden navigation, `aria-controls`, foc
 scenario identity, and complete classification.
 
 Hosted run
-[`31173078455`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31173078455)
+[`31182339756`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31182339756)
 is terminal green for the current branch tip. Workflow lint, the seven BlueMap implementations,
 the real Java CLI round trip, workspace lint/build/all 13 package typechecks, the Windows Squirrel
 installer, generated-world render, and the real-app screenshot capture all passed. The full suite
-reported **650 test files passed**, **5 skipped**, **9,563 tests passed**, and **18 skipped**. Release
-publication was correctly skipped on the phase branch.
+reported **660 test files passed**, **5 skipped**, **9,686 tests passed**, and **18 skipped**. The
+screenshot gate reported **24 passed** and uploaded 166 evidence files. Release publication was
+correctly skipped on the phase branch.
 
 That branch proof is not the live website. Issue
 [#92](https://github.com/Ding-Ding-Projects/material-bluemap/issues/92) remains open until the

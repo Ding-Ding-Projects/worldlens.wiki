@@ -43,10 +43,13 @@ The detailed canonical article is
 
 ## Compact proof
 
-Branch commits
-[`82139b484903d81997e11306292983dbd55a608f`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/82139b484903d81997e11306292983dbd55a608f)
-and [`28902b48ed3c8aa3a7314c6aff791952908c97e7`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/28902b48ed3c8aa3a7314c6aff791952908c97e7)
-contain eighteen machine-readable production-site records and fourteen genuine headless captures.
+Final integrated branch commit
+[`95a3e689c5a1605a0140452138c8ff18fd9f73db`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/95a3e689c5a1605a0140452138c8ff18fd9f73db)
+contains the eighteen machine-readable production-site records and fourteen genuine headless
+captures. It includes exact corrected default-branch commit
+[`ff2a8db67329311357f3ffe858d1d78b25ac7ab1`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/ff2a8db67329311357f3ffe858d1d78b25ac7ab1)
+through merge commit
+[`f713d1a5dcbc2209711f24b3ca5b7a2b3c584916`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/f713d1a5dcbc2209711f24b3ca5b7a2b3c584916).
 The proof drives ten routes rather than only Home:
 
 | Surface | Viewport | Scale | Result |
@@ -74,13 +77,14 @@ final state fails the run. A committed guard rejects legacy or incomplete proof 
 ## Hosted branch proof
 
 Run
-[`31173078455`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31173078455)
-is the exact terminal-green cloud run for `28902b48ed3c8aa3a7314c6aff791952908c97e7`.
+[`31182339756`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31182339756)
+is the exact terminal-green cloud run for `95a3e689c5a1605a0140452138c8ff18fd9f73db`.
 Workflow lint, the seven BlueMap implementations, the real Java CLI round trip, workspace lint,
 build, all 13 package typechecks, the Windows Squirrel installer, generated-world render, and the
-real-app screenshot capture all passed. The full suite reported **650 test files passed**, **5
-skipped**, **9,563 tests passed**, and **18 skipped**. Release publication was correctly skipped on
-the phase branch.
+real-app screenshot capture all passed. The full suite reported **660 test files passed**, **5
+skipped**, **9,686 tests passed**, and **18 skipped**. The screenshot gate reported **24 passed**
+and uploaded 166 files in the evidence artifact. Release publication was correctly skipped on the
+phase branch.
 
 ## Verification boundary
 
