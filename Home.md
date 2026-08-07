@@ -1,6 +1,6 @@
-# Material BlueMap
+# Worldlens
 
-The project documentation is published at the [Material 3 site](https://ding-ding-projects.github.io/material-bluemap/).
+The project documentation is published at the [Material 3 site](https://ding-ding-projects.github.io/worldlens/).
 
 ## Pages surface
 
@@ -27,17 +27,17 @@ rule. Every docked panel and transient popover/menu shares persisted, viewport-b
 controls; transient surfaces drag and all have keyboard and reset paths.
 
 The source-level verification boundary is documented in the repository's
-[design/HANDOFF.md](https://github.com/Ding-Ding-Projects/material-bluemap/blob/main/design/HANDOFF.md)
-and [design/ROADMAP.md](https://github.com/Ding-Ding-Projects/material-bluemap/blob/main/design/ROADMAP.md).
+[design/HANDOFF.md](https://github.com/Ding-Ding-Projects/worldlens/blob/main/design/HANDOFF.md)
+and [design/ROADMAP.md](https://github.com/Ding-Ding-Projects/worldlens/blob/main/design/ROADMAP.md).
 
 ## Verification boundary
 
 The final integrated phase branch is
-[`95a3e689c5a1605a0140452138c8ff18fd9f73db`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/95a3e689c5a1605a0140452138c8ff18fd9f73db).
+[`95a3e689c5a1605a0140452138c8ff18fd9f73db`](https://github.com/Ding-Ding-Projects/worldlens/commit/95a3e689c5a1605a0140452138c8ff18fd9f73db).
 It contains exact corrected default-branch commit
-[`ff2a8db67329311357f3ffe858d1d78b25ac7ab1`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/ff2a8db67329311357f3ffe858d1d78b25ac7ab1)
+[`ff2a8db67329311357f3ffe858d1d78b25ac7ab1`](https://github.com/Ding-Ding-Projects/worldlens/commit/ff2a8db67329311357f3ffe858d1d78b25ac7ab1)
 through merge
-[`f713d1a5dcbc2209711f24b3ca5b7a2b3c584916`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/f713d1a5dcbc2209711f24b3ca5b7a2b3c584916).
+[`f713d1a5dcbc2209711f24b3ca5b7a2b3c584916`](https://github.com/Ding-Ding-Projects/worldlens/commit/f713d1a5dcbc2209711f24b3ca5b7a2b3c584916).
 Eighteen machine-readable production-build records and fourteen genuine headless captures cover ten
 routes at compact 360, 390 and 414 CSS-pixel viewports, bilingual 390 CSS pixels at 200%, and a
 1024 CSS-pixel desktop. All 18 records use schema version 2. The driver records every overflow
@@ -47,7 +47,7 @@ final collapse state, toggle visibility, hidden navigation, `aria-controls`, foc
 scenario identity, and complete classification.
 
 Hosted run
-[`31182339756`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31182339756)
+[`31182339756`](https://github.com/Ding-Ding-Projects/worldlens/actions/runs/31182339756)
 is terminal green for the current branch tip. Workflow lint, the seven BlueMap implementations,
 the real Java CLI round trip, workspace lint/build/all 13 package typechecks, the Windows Squirrel
 installer, generated-world render, and the real-app screenshot capture all passed. The full suite
@@ -55,7 +55,6 @@ reported **660 test files passed**, **5 skipped**, **9,686 tests passed**, and *
 screenshot gate reported **24 passed** and uploaded 166 evidence files. Release publication was
 correctly skipped on the phase branch.
 
-That branch proof is not the live website. Issue
-[#92](https://github.com/Ding-Ding-Projects/material-bluemap/issues/92) remains open until the
-change reaches the default branch, the Pages workflow completes, and the published URL is read
-back. The green phase-branch CI proves the source and build, not the live website.
+That branch proof was followed by default-branch integration and live-site verification. Issue
+[#92](https://github.com/Ding-Ding-Projects/worldlens/issues/92) is closed with the terminal Pages
+run and published-origin readback recorded on the issue.

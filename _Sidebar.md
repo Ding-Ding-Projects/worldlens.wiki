@@ -1,3 +1,3 @@
 - [Home](Home)
 - [GitHub Pages feature parity](GitHub-Pages-feature-parity)
-- [Live documentation site](https://ding-ding-projects.github.io/material-bluemap/)
+- [Live documentation site](https://ding-ding-projects.github.io/worldlens/)

@@ -39,17 +39,17 @@ The two newest guarded categories are not paper entries:
   viewport, persist per surface, reset and have keyboard controls; every transient surface drags.
 
 The detailed canonical article is
-[`docs/pages-feature-parity.md`](https://github.com/Ding-Ding-Projects/material-bluemap/blob/main/docs/pages-feature-parity.md).
+[`docs/pages-feature-parity.md`](https://github.com/Ding-Ding-Projects/worldlens/blob/main/docs/pages-feature-parity.md).
 
 ## Compact proof
 
 Final integrated branch commit
-[`95a3e689c5a1605a0140452138c8ff18fd9f73db`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/95a3e689c5a1605a0140452138c8ff18fd9f73db)
+[`95a3e689c5a1605a0140452138c8ff18fd9f73db`](https://github.com/Ding-Ding-Projects/worldlens/commit/95a3e689c5a1605a0140452138c8ff18fd9f73db)
 contains the eighteen machine-readable production-site records and fourteen genuine headless
 captures. It includes exact corrected default-branch commit
-[`ff2a8db67329311357f3ffe858d1d78b25ac7ab1`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/ff2a8db67329311357f3ffe858d1d78b25ac7ab1)
+[`ff2a8db67329311357f3ffe858d1d78b25ac7ab1`](https://github.com/Ding-Ding-Projects/worldlens/commit/ff2a8db67329311357f3ffe858d1d78b25ac7ab1)
 through merge commit
-[`f713d1a5dcbc2209711f24b3ca5b7a2b3c584916`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/f713d1a5dcbc2209711f24b3ca5b7a2b3c584916).
+[`f713d1a5dcbc2209711f24b3ca5b7a2b3c584916`](https://github.com/Ding-Ding-Projects/worldlens/commit/f713d1a5dcbc2209711f24b3ca5b7a2b3c584916).
 The proof drives ten routes rather than only Home:
 
 | Surface | Viewport | Scale | Result |
@@ -68,16 +68,16 @@ clipping, an undersized target, missing toggle inversion or localized label chan
 `aria-controls`, hidden-navigation mismatch, wrong scenario, incomplete classification, or incorrect
 final state fails the run. A committed guard rejects legacy or incomplete proof records.
 
-![Appearance editor at 414x844 bilingual with no horizontal clipping](https://raw.githubusercontent.com/Ding-Ding-Projects/material-bluemap/82139b484903d81997e11306292983dbd55a608f/docs/screenshots/pages-parity-appearance-414x844-bilingual.png)
+![Appearance editor at 414x844 bilingual with no horizontal clipping](https://raw.githubusercontent.com/Ding-Ding-Projects/worldlens/82139b484903d81997e11306292983dbd55a608f/docs/screenshots/pages-parity-appearance-414x844-bilingual.png)
 
-![Guided scheduled-settings editor in compact bilingual mode](https://raw.githubusercontent.com/Ding-Ding-Projects/material-bluemap/5a6dd201e4aa1ba5eb41a044017c39c79ff36a31/docs/screenshots/pages-parity-schedule-390x844-bilingual.png)
+![Guided scheduled-settings editor in compact bilingual mode](https://raw.githubusercontent.com/Ding-Ding-Projects/worldlens/5a6dd201e4aa1ba5eb41a044017c39c79ff36a31/docs/screenshots/pages-parity-schedule-390x844-bilingual.png)
 
-![Command palette and teleport results at compact 200% scale](https://raw.githubusercontent.com/Ding-Ding-Projects/material-bluemap/5a6dd201e4aa1ba5eb41a044017c39c79ff36a31/docs/screenshots/pages-parity-command-390x844-bilingual-2x.png)
+![Command palette and teleport results at compact 200% scale](https://raw.githubusercontent.com/Ding-Ding-Projects/worldlens/5a6dd201e4aa1ba5eb41a044017c39c79ff36a31/docs/screenshots/pages-parity-command-390x844-bilingual-2x.png)
 
 ## Hosted branch proof
 
 Run
-[`31182339756`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31182339756)
+[`31182339756`](https://github.com/Ding-Ding-Projects/worldlens/actions/runs/31182339756)
 is the exact terminal-green cloud run for `95a3e689c5a1605a0140452138c8ff18fd9f73db`.
 Workflow lint, the seven BlueMap implementations, the real Java CLI round trip, workspace lint,
 build, all 13 package typechecks, the Windows Squirrel installer, generated-world render, and the
@@ -88,13 +88,12 @@ phase branch.
 
 ## Verification boundary
 
-The screenshots, metrics and hosted run prove the source branch and its built artifacts. They do
-not prove the live Pages origin has updated. Live deployment remains tracked in issue
-[#92](https://github.com/Ding-Ding-Projects/material-bluemap/issues/92) until default-branch ancestry,
-terminal CI, the Pages workflow, and the published URL are all read back.
+The screenshots, metrics and hosted run prove the source branch and its built artifacts. The
+follow-up default-branch Pages run and published-origin readback are recorded in closed issue
+[#92](https://github.com/Ding-Ding-Projects/worldlens/issues/92).
 
 ## Suggested pages
 
 - [Home](Home)
-- [Live documentation site](https://ding-ding-projects.github.io/material-bluemap/)
-- [Issue #92](https://github.com/Ding-Ding-Projects/material-bluemap/issues/92)
+- [Live documentation site](https://ding-ding-projects.github.io/worldlens/)
+- [Issue #92](https://github.com/Ding-Ding-Projects/worldlens/issues/92)
