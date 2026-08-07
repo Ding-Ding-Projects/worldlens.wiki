@@ -31,20 +31,22 @@ The two newest guarded categories are not paper entries:
 - **Scheduled settings and external sources** provides versioned, bounded language/appearance
   rules across date, time, weekday, timezone, cross-midnight and equal-endpoint windows. A rule can
   use local state, a bounded HTTPS/loopback JSON API, or a Home Assistant `input_boolean` or
-  `binary_sensor`. Credentials remain vault references; validation, timeouts, response bounds,
-  precedence, history and base-value recovery are explicit.
-- **Resizable and draggable panel geometry** covers settings panels, tab panels, anchored panels
-  and interactive overlays. All resize, clamp to the viewport, persist per surface, reset and have
-  keyboard controls; the two floating classes also drag.
+  `binary_sensor`. Tokens live only in page-session memory; `off` falls through to the next matching
+  rule, while unavailable/authentication responses fail closed. Validation, timeouts, response
+  bounds, precedence, history and base-value recovery are explicit.
+- **Resizable and draggable panel geometry** covers docked panels and every transient owner:
+  anchored popovers, dialog overlays, menu overlays and command menus. All resize, clamp to the
+  viewport, persist per surface, reset and have keyboard controls; every transient surface drags.
 
 The detailed canonical article is
 [`docs/pages-feature-parity.md`](https://github.com/Ding-Ding-Projects/material-bluemap/blob/main/docs/pages-feature-parity.md).
 
 ## Compact proof
 
-Branch commit
-[`5a6dd201e4aa1ba5eb41a044017c39c79ff36a31`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/5a6dd201e4aa1ba5eb41a044017c39c79ff36a31)
-contains eighteen machine-readable production-site records and fourteen genuine headless captures.
+Branch commits
+[`82139b484903d81997e11306292983dbd55a608f`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/82139b484903d81997e11306292983dbd55a608f)
+and [`28902b48ed3c8aa3a7314c6aff791952908c97e7`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/28902b48ed3c8aa3a7314c6aff791952908c97e7)
+contain eighteen machine-readable production-site records and fourteen genuine headless captures.
 The proof drives ten routes rather than only Home:
 
 | Surface | Viewport | Scale | Result |
@@ -53,13 +55,17 @@ The proof drives ten routes rather than only Home:
 | Home navigation, bilingual | 390×844 | 200% | Longest labels fit in collapsed and expanded states |
 | Settings and Schedules | 390×844, 1024×768 | 100% | Guided editor and provenance surface fit |
 | Search/regex and command teleport | 360×640, 390×844 | 100% and 200% | Anchored builder/palette remain bounded |
-| Appearance and changelog/date | 414×844, 414×896 | 100% | Intended inner scrollers classified; no accidental clip |
+| Appearance and changelog/date | 414×844, 414×896 | 100% | Editor has zero horizontal overflow/out-of-bounds descendants; no accidental clip |
 | Notifications, tab/group menus, exports/bulk | 390×844, 414×896 | 100% | Exact interactive routes complete |
 
-The driver records the complete overflow candidate list instead of truncating it at forty. Every
+All records use schema version 2. The driver records the complete overflow candidate list instead
+of truncating it at forty. Every
 candidate is classified as accidental clipping or a deliberate bounded internal scroller; accidental
-clipping, an undersized target, missing toggle, broken `aria-controls`, hidden-navigation mismatch,
-or incorrect final state fails the run.
+clipping, an undersized target, missing toggle inversion or localized label change, broken
+`aria-controls`, hidden-navigation mismatch, wrong scenario, incomplete classification, or incorrect
+final state fails the run. A committed guard rejects legacy or incomplete proof records.
+
+![Appearance editor at 414x844 bilingual with no horizontal clipping](https://raw.githubusercontent.com/Ding-Ding-Projects/material-bluemap/82139b484903d81997e11306292983dbd55a608f/docs/screenshots/pages-parity-appearance-414x844-bilingual.png)
 
 ![Guided scheduled-settings editor in compact bilingual mode](https://raw.githubusercontent.com/Ding-Ding-Projects/material-bluemap/5a6dd201e4aa1ba5eb41a044017c39c79ff36a31/docs/screenshots/pages-parity-schedule-390x844-bilingual.png)
 
@@ -68,14 +74,10 @@ or incorrect final state fails the run.
 ## Hosted branch proof
 
 Run
-[`31167316215`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31167316215)
-is terminal green at exact commit `5a6dd201e4aa1ba5eb41a044017c39c79ff36a31`:
-
-- lint, all 13 workspace builds and all 13 typechecks passed;
-- 648 test files and 9,539 tests passed; five files and 18 opt-in tests skipped;
-- workflow lint, seven BlueMap implementation builds and the real Java CLI round trip passed;
-- Windows Squirrel installer, generated-world render and the 15m49s screenshot capture passed; and
-- release publication was correctly skipped on this phase branch.
+[`31173078455`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31173078455)
+is the exact cloud run for `28902b48ed3c8aa3a7314c6aff791952908c97e7`. It remains **running**
+until GitHub reports a terminal conclusion; no hosted success is claimed in advance. Local lint,
+all 13 package typechecks, the workspace build, and the full `pnpm test:ci` run are terminal green.
 
 ## Verification boundary
 

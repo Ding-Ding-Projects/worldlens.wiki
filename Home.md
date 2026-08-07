@@ -21,10 +21,10 @@ dropping them. See [GitHub Pages feature parity](GitHub-Pages-feature-parity).
 狀態會記住。41 項功能清單逐項有 source 同 test 證據，唔會用「網站細細地」做走數通行證。
 
 Settings also has a guided **Schedules** tab for versioned language and appearance rules. Rules can
-use local date/time/weekday windows, a bounded JSON API, or a Home Assistant boolean entity. Every
-settings panel, tab panel, anchored panel and interactive overlay shares persisted,
-viewport-bounded resize controls; floating panels also drag and all four classes have keyboard and
-reset paths.
+use local date/time/weekday windows, a bounded JSON API, or a Home Assistant boolean entity. The
+Home Assistant token lives only in page-session memory; `off` falls through to the next matching
+rule. Every docked panel and transient popover/menu shares persisted, viewport-bounded resize
+controls; transient surfaces drag and all have keyboard and reset paths.
 
 The source-level verification boundary is documented in the repository's
 [design/HANDOFF.md](https://github.com/Ding-Ding-Projects/material-bluemap/blob/main/design/HANDOFF.md)
@@ -32,20 +32,22 @@ and [design/ROADMAP.md](https://github.com/Ding-Ding-Projects/material-bluemap/b
 
 ## Verification boundary
 
-The responsive-navigation source is on branch commit
-[`5a6dd201e4aa1ba5eb41a044017c39c79ff36a31`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/5a6dd201e4aa1ba5eb41a044017c39c79ff36a31).
+The rejected-proof repair is on branch commits
+[`82139b484903d81997e11306292983dbd55a608f`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/82139b484903d81997e11306292983dbd55a608f)
+and [`28902b48ed3c8aa3a7314c6aff791952908c97e7`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/28902b48ed3c8aa3a7314c6aff791952908c97e7).
 Eighteen machine-readable production-build records and fourteen genuine headless captures cover ten
 routes at compact 360, 390 and 414 CSS-pixel viewports, bilingual 390 CSS pixels at 200%, and a
-1024 CSS-pixel desktop. The driver records every overflow candidate, classifies intended internal
-scrollers, and reports zero accidental clipping or undersized targets. It also checks the exact
-final collapse state, toggle visibility, hidden navigation, `aria-controls`, and focus retention.
+1024 CSS-pixel desktop. All 18 records use schema version 2. The driver records every overflow
+candidate, classifies intended internal scrollers, and reports zero accidental clipping or
+undersized targets. It also checks both toggle inversions and localized label changes, the exact
+final collapse state, toggle visibility, hidden navigation, `aria-controls`, focus retention,
+scenario identity, and complete classification.
 
 Hosted run
-[`31167316215`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31167316215)
-is terminal green at that exact commit: 648 test files and 9,539 tests passed, with five files and
-18 opt-in tests skipped. Workflow lint, all seven Java builds, the real Java CLI round trip,
-Windows Squirrel installer, generated-world render, and screenshot capture passed. Release
-publication was correctly skipped because this is a phase branch.
+[`31173078455`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31173078455)
+is the exact run for the current branch tip. It is **running**; no terminal hosted conclusion is
+claimed yet. Local lint, all 13 package typechecks, the workspace build, and full `pnpm test:ci` are
+terminal green.
 
 That branch proof is not the live website. Issue
 [#92](https://github.com/Ding-Ding-Projects/material-bluemap/issues/92) remains open until the
