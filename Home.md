@@ -55,7 +55,29 @@ reported **660 test files passed**, **5 skipped**, **9,686 tests passed**, and *
 screenshot gate reported **24 passed** and uploaded 166 evidence files. Release publication was
 correctly skipped on the phase branch.
 
-That branch proof is not the live website. Issue
-[#92](https://github.com/Ding-Ding-Projects/material-bluemap/issues/92) remains open until the
-change reaches the default branch, the Pages workflow completes, and the published URL is read
-back. The green phase-branch CI proves the source and build, not the live website.
+Default branch
+[`64858ee71f2ee47e07dd7f6aa0de969e5ac3be02`](https://github.com/Ding-Ding-Projects/material-bluemap/commit/64858ee71f2ee47e07dd7f6aa0de969e5ac3be02)
+now contains the phase. Pages run
+[`31185003139`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31185003139)
+passed both build and deployment for that exact SHA. A fresh off-screen readback of the published
+old-slug site then proved the 390×844 rail starts collapsed with a reachable 44×44 toggle,
+expansion/collapse keeps focus and correct ARIA, both explicit states persist across reloads, and
+document/body horizontal overflow stays at zero. The 1024×768 desktop proof also passed with no
+accidental clipping. The live page identifies worldlens **0.1.0**, displays the verified Windows
+Squirrel installer metadata, loads the new hashed asset, and exposes both the Pages feature card
+and its detailed guarded-inventory article.
+
+Default-branch CI
+[`31185003294`](https://github.com/Ding-Ding-Projects/material-bluemap/actions/runs/31185003294)
+is terminal green at the same SHA: **660 test files / 9,686 tests**, every build and typecheck, the
+real Java CLI round trip, generated-world render, Windows Squirrel installer, release publication
+and 24-test screenshot gate passed. Release
+[`v0.1.0-build.734`](https://github.com/Ding-Ding-Projects/material-bluemap/releases/tag/v0.1.0-build.734)
+is non-draft and targets that exact commit.
+
+![Live compact Pages navigation at exact integrated default-branch SHA](images/pages-live-64858ee-mobile-collapsed.png)
+
+The branch, exact default branch, both hosted workflows and the published website are now proven.
+Issue [#92](https://github.com/Ding-Ding-Projects/material-bluemap/issues/92) can close. The physical
+repository and Pages URL stay under `material-bluemap` until the separate atomic repository rename;
+that rename is deliberately not inferred from this completed live-site proof.
