@@ -28,6 +28,8 @@ No conflict resolution was required. No unmerged index entries or conflict marke
 - `git fetch --all --prune` completed before the closeout edits.
 - `git ls-remote --heads origin` and `git ls-remote --symref origin HEAD` were used to verify remote refs.
 - Preservation commit before dewing: `e878526a17dd262b80b00a619828fcbf83513619`.
+- Archive-evidence commit: `63630edb9e1f544d14b457205f76c7e2803ae531`.
+- `main` was dewed to `origin/main` and verified with `git ls-remote` at `63630edb9e1f544d14b457205f76c7e2803ae531`.
 - External archive: `C:\Users\cntow\OneDrive\OakKayBackups\worldlens.wiki\zips\worldlens.wiki-20260918T172614Z.7z`.
 - Archive verification: full 7-Zip test passed, 235,065 bytes, 45 files, 19 folders.
 - `gh repo view Ding-Ding-Projects/worldlens.wiki` could not resolve the wiki repository, so issue and project inspection through `gh` remains an external-state blocker.
