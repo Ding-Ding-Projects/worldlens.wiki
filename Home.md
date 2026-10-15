@@ -7,7 +7,7 @@ The project documentation is published at the [Material 3 site](https://ding-din
 
 The server wizard now offers a readiness-only Linux SSH process route using a saved host profile and proposed memory/port controls. Eight ordered observations preserve strict host trust and stop on unavailable or unknown prerequisites. Next and Create stay disabled, including after a passed observation. Remote installation and invocation-bound authenticated console remain unfinished.
 
-The source continuation passed 169 focused feature tests, 93 documentation/content tests and 15 build/inventory tests, plus application/UI/site type checks and the complete Linux workspace build. Native Windows root build/installer, live SSH and Docker runtime acceptance remain separate unverified work. The feature ledger now records 107 IDs and 505 pending surface requirements.
+The source continuation passed 169 focused feature tests, 93 documentation/content tests and 15 build/inventory tests, plus application/UI/site type checks and the complete Linux workspace build. Subsequently, CI 38799594959 passed at 8b6a6a3 and published v1.0.2073, including Windows packaging. Main daf5bade870f14c5add1804e363b9600f83c7c12 adds five real Linux SSH cases, native Electron wizard acceptance and a fix for loading saved profiles when remote process is selected directly. The controlled fixture preserves existing content; Next remains disabled. Thirty selected UI tests and all 916 site tests passed. Interactive Windows, deployment-host, installation and console acceptance remain pending. The feature ledger now records 107 IDs and 505 pending surface requirements.
 
 - [Readiness workflow and security boundaries](https://github.com/Ding-Ding-Projects/worldlens/blob/main/docs/server-management/ssh-process-readiness.md)
 - [Maintained viewer build ordering](https://github.com/Ding-Ding-Projects/worldlens/blob/main/docs/build/maintained-viewer.md)
@@ -15,7 +15,7 @@ The source continuation passed 169 focused feature tests, 93 documentation/conte
 
 ### 廣東話
 
-伺服器 wizard 新增唯讀 Linux SSH 程序準備檢查，可以揀已儲存主機、記憶體同連接埠。八個觀察保留嚴格主機信任；即使通過，下一步同建立仍然停用。遠端安裝同綁定程序嘅認證控制台未完成。本機針對性測試、型別檢查同完整 Linux workspace 建置通過，但 Windows 原生、真實 SSH 同 Docker 執行仍須獨立驗證。107 項係要求數量，505 項介面要求仍然待完成。
+伺服器 wizard 新增唯讀 Linux SSH 程序準備檢查，可以揀已儲存主機、記憶體同連接埠。八個觀察保留嚴格主機信任；即使通過，下一步同建立仍然停用。遠端安裝同綁定程序嘅認證控制台未完成。本機針對性測試、型別檢查同完整 Linux workspace 建置通過，其後 CI 38799594959 通過並發佈 v1.0.2073；daf5bad 加入五項真實 Linux SSH 測試、原生精靈驗收同主機清單載入修正，30 項介面同 916 項網站測試通過。Windows 互動、部署主機、安裝同 console 仍待完成。107 項係要求數量，505 項介面要求仍然待完成。
 
 ## Pages surface
 
