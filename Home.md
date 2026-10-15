@@ -2,6 +2,21 @@
 
 The project documentation is published at the [Material 3 site](https://ding-ding-projects.github.io/worldlens/).
 
+
+## Read-only SSH-process readiness (2026-10-15)
+
+The server wizard now offers a readiness-only Linux SSH process route using a saved host profile and proposed memory/port controls. Eight ordered observations preserve strict host trust and stop on unavailable or unknown prerequisites. Next and Create stay disabled, including after a passed observation. Remote installation and invocation-bound authenticated console remain unfinished.
+
+The source continuation passed 169 focused feature tests, 93 documentation/content tests and 15 build/inventory tests, plus application/UI/site type checks and the complete Linux workspace build. Native Windows root build/installer, live SSH and Docker runtime acceptance remain separate unverified work. The feature ledger now records 107 IDs and 505 pending surface requirements.
+
+- [Readiness workflow and security boundaries](https://github.com/Ding-Ding-Projects/worldlens/blob/main/docs/server-management/ssh-process-readiness.md)
+- [Maintained viewer build ordering](https://github.com/Ding-Ding-Projects/worldlens/blob/main/docs/build/maintained-viewer.md)
+- [Current continuation handoff](https://github.com/Ding-Ding-Projects/worldlens/blob/main/CLOSEOUT_PROMPT.md)
+
+### 廣東話
+
+伺服器 wizard 新增唯讀 Linux SSH 程序準備檢查，可以揀已儲存主機、記憶體同連接埠。八個觀察保留嚴格主機信任；即使通過，下一步同建立仍然停用。遠端安裝同綁定程序嘅認證控制台未完成。本機針對性測試、型別檢查同完整 Linux workspace 建置通過，但 Windows 原生、真實 SSH 同 Docker 執行仍須獨立驗證。107 項係要求數量，505 項介面要求仍然待完成。
+
 ## Pages surface
 
 The site uses a browser-style tab shell with repository-backed changelog entries, command
