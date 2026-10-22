@@ -96,3 +96,8 @@ The branch, exact default branch, both hosted workflows and the published websit
 Issue [#92](https://github.com/Ding-Ding-Projects/worldlens/issues/92) is closed. The later atomic
 cutover renamed the physical repository and Pages URL to Worldlens; the links above now use the
 canonical location while retaining the exact historical commits and runs.
+
+## Rendering and local server repairs, 2026-10-22
+
+The [rendering controls and server startup guide](Render-controls-and-server-startup) covers live speed, optional dynamic scheduling, live maps, configuration guidance, background rendering, installed-distribution WSL and local startup diagnostics, with explicit verification limits.
+
